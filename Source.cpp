@@ -1,4 +1,5 @@
 #include <iostream>
+#include "functions.h"
 using namespace std;
 
 
@@ -14,6 +15,6 @@ int main()
 	cout << a << " * " << b << " = " << c << endl;
 	c = a - b;
 	cout << a << " - " << b << " = " << c << endl;
-
+	cout << "Distance to (a,b) = " << distance(a, b) << endl;
 	return 0;
 }
