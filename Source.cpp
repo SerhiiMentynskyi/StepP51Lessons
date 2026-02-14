@@ -10,5 +10,7 @@ int main()
 	cout << "b = "; cin >> b;
 	c = a + b;
 	cout << a << " + " << b << " = " << c << endl;
+	c = a * b;
+	cout << a << " * " << b << " = " << c << endl;
 	return 0;
 }
